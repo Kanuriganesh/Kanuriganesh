@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Ganesh</h1>
 <h3 align="center">A passionate fullstack developer from India</h3>
 
-- 🔭 I’m currently working on **fullstack**
+- 🔭 I’m currently working on **AI**
 
-- 🌱 I’m currently learning **frontend**
+- 🌱 I’m currently learning **ML**
 
-- 💬 Ask me about **frontend**
+- 💬 Ask me about **ML**
 
 - 📫 How to reach me **kanuriganesh05@gmail.com**
 
